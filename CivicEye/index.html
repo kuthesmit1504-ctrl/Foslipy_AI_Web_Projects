@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CivicEye helps citizens document and track local civic problems.">
+<title>CivicEye — Report. Track. Improve.</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brandmark">◎</span> Civic<span>Eye</span></a><nav><a href="#how">How it works</a><a href="#report">Report an issue</a><a href="#my-reports">My reports</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">YOUR CITY. YOUR VOICE.</p><h1>See a problem?<br><span>Help fix it.</span></h1><p class="lead">Report potholes, garbage, water leaks and other neighbourhood issues. Keep a record and follow their progress.</p><a class="btn primary" href="#report">Report a problem <span>→</span></a><div class="trust"><span>● Simple reporting</span><span>● Photo evidence</span><span>● Track your reports</span></div></div><div class="hero-art"><div class="city-card"><div class="city-top"><span>NEIGHBOURHOOD WATCH</span><span class="live-dot">● LIVE</span></div><div class="road"><div class="roadline"></div><div class="pin">!</div><div class="building b1"></div><div class="building b2"></div><div class="tree">♣</div></div><div class="mini-report"><span class="mini-icon">⚠</span><div><b>Road damage reported</b><small>Community report · Just now</small></div><span class="status pending">Pending</span></div></div></div></section>
+<section class="stats"><div><b id="total-count">0</b><span>Reports submitted here</span></div><div><b>4</b><span>Issue categories</span></div><div><b>24/7</b><span>Report anytime</span></div></section>
+<section class="section" id="how"><div class="section-heading"><p class="eyebrow">THREE SIMPLE STEPS</p><h2>Make your neighbourhood better</h2></div><div class="steps"><article><span>01</span><h3>Spot an issue</h3><p>Notice a civic problem in your area? Take a photo if you can.</p></article><article><span>02</span><h3>Submit a report</h3><p>Choose a category, add the location and describe the problem.</p></article><article><span>03</span><h3>Track your report</h3><p>Find your submitted reports and check their saved status.</p></article></div></section>
+<section class="section report-section" id="report"><div class="section-heading"><p class="eyebrow">MAKE A DIFFERENCE</p><h2>Report a local problem</h2><p>Fields marked * are required. Your report is saved on this device.</p></div><form id="report-form" class="form-card">
+<div class="form-grid"><label>Issue category *<select id="category" required><option value="">Select a category</option><option>Road / Pothole</option><option>Garbage / Waste</option><option>Water Leakage</option><option>Streetlight</option><option>Other</option></select></label><label>Area / location *<input id="location" required maxlength="100" placeholder="e.g. Juinagar Sector 24"></label></div>
+<label>Describe the problem *<textarea id="description" required minlength="10" maxlength="500" rows="4" placeholder="Tell us what happened and where..."></textarea><small class="hint">Please enter at least 10 characters.</small></label>
+<label>Upload a photo (optional)<input id="photo" type="file" accept="image/*"><small class="hint">Image is kept locally in this browser. Keep it under 2 MB.</small></label>
+<div id="form-error" class="message error" role="alert"></div><div id="form-success" class="message success" role="status"></div><button class="btn primary" type="submit">Submit report <span>→</span></button>
+</form></section>
+<section class="section" id="my-reports"><div class="list-heading"><div><p class="eyebrow">YOUR ACTIVITY</p><h2>My complaints</h2></div><button id="clear-reports" class="btn outline small" type="button">Clear all</button></div><div id="reports-list" class="reports-list"><div class="empty">No reports yet. Your submitted reports will appear here.</div></div></section>
+</main><footer><a class="brand" href="#"><span class="brandmark">◎</span> Civic<span>Eye</span></a><p>See the Problem. Report the Change.</p><small>Student project demonstration · Reports are stored locally, not sent to a municipal authority.</small></footer>
+<script src="app.js"></script></body></html>
