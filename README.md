@@ -9,7 +9,7 @@ The projects are CivicEye and SkillBridge. I chose these ideas to explore how we
 **College:** S. K. College of Science & Commerce
 
 ---
-
+ 
 ## 1. CivicEye – AI-Powered City Problem Reporter
 
 CivicEye is a website that helps people report problems in their local areas. People often notice issues like damaged roads, garbage, drainage problems and other civic issues. Through this platform, they can submit complaints online.
