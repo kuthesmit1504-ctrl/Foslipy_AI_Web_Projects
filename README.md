@@ -102,13 +102,9 @@ I used AI assistance during different stages of the projects. These are represen
 
 After developing the projects, I checked the deployed websites to make sure they opened properly and reviewed their main features and user interfaces.
 
-## Project Screenshots
-
-Screenshots of CivicEye and SkillBridge will be added here.
-
 ## Demo Video
 
-**Demo Video Link:** To be added.
+**Demo Video Link:** https://drive.google.com/drive/folders/12kr0LRaR89KwLR0KiJw77WSA0vVoeZXu?usp=sharing
 
 The video will demonstrate both projects, their main features and the development process.
 
